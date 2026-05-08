@@ -1,0 +1,137 @@
+.app {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: #f6f7f9;
+}
+
+.topbar {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 18px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+button {
+  cursor: pointer;
+}
+
+.topbar button {
+  padding: 8px 14px;
+}
+
+.status {
+  color: #555;
+  font-size: 14px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 760px 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.pdfPanel {
+  height: calc(100vh - 100px);
+  overflow: auto;
+  background: #e7e7e7;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.pageWrap {
+  position: relative;
+  width: 720px;
+  margin-bottom: 20px;
+  background: white;
+}
+
+.highlight {
+  position: absolute;
+  border: 3px solid #f59e0b;
+  background: rgba(245, 158, 11, 0.25);
+  pointer-events: none;
+  box-sizing: border-box;
+  z-index: 20;
+}
+
+.dataPanel {
+  height: calc(100vh - 100px);
+  overflow: auto;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.fieldCard {
+  border: 1px solid #ddd;
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.fieldHeader {
+  width: 100%;
+  border: none;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  padding: 0;
+  margin-bottom: 8px;
+}
+
+.fieldLabel {
+  text-transform: capitalize;
+  font-weight: bold;
+}
+
+.fieldCard input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.hint {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #666;
+}
+
+.badge {
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 12px;
+  color: white;
+}
+
+.badge.good {
+  background: #16a34a;
+}
+
+.badge.medium {
+  background: #ca8a04;
+}
+
+.badge.low {
+  background: #dc2626;
+}
+
+.itemCard {
+  border: 1px solid #ddd;
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.itemCard:hover,
+.fieldCard:hover {
+  background: #f0f7ff;
+}
