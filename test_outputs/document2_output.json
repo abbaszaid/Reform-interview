@@ -1,0 +1,121 @@
+{
+  "document_type": "bill_of_lading",
+  "quality_score": 0.78,
+  "fields": {
+    "bill_of_lading_number": {
+      "value": "HBL75421US",
+      "confidence": 0.93,
+      "page": 1,
+      "bbox": {
+        "left": 0.8908088207244873,
+        "top": 0.09703294187784195,
+        "width": 0.0858876183629036,
+        "height": 0.010004500858485699
+      }
+    },
+    "invoice_number": {
+      "value": "",
+      "confidence": 0,
+      "page": null,
+      "bbox": null
+    },
+    "shipper_name": {
+      "value": "Crowley Logistics, Inc.",
+      "confidence": 0.44,
+      "page": 1,
+      "bbox": {
+        "left": 0.44641315937042236,
+        "top": 0.05270920693874359,
+        "width": 0.17211687564849854,
+        "height": 0.015002677217125893
+      }
+    },
+    "shipper_address": {
+      "value": "",
+      "confidence": 0,
+      "page": null,
+      "bbox": null
+    },
+    "consignee_name": {
+      "value": "AQUAPURA SA",
+      "confidence": 0.96,
+      "page": 1,
+      "bbox": {
+        "left": 0.03150118887424469,
+        "top": 0.17871852219104767,
+        "width": 0.10185673832893372,
+        "height": 0.009671217761933804
+      }
+    },
+    "consignee_address": {
+      "value": "250 METROS OESTE DE OFF DE PIZZA HUT ZONA INDS DE PAVA, SAN JOSE, Costa Rica",
+      "confidence": 0.17,
+      "page": 1,
+      "bbox": {
+        "left": 0.03020649403333664,
+        "top": 0.19405722618103027,
+        "width": 0.33189743757247925,
+        "height": 0.03168153017759323
+      }
+    },
+    "total_value_of_goods": {
+      "value": "",
+      "confidence": 0,
+      "page": null,
+      "bbox": null
+    }
+  },
+  "line_items": [
+    {
+      "quantity": {
+        "value": "14",
+        "raw_value": "14",
+        "parsed_value": 14,
+        "confidence": 0.78,
+        "page": null,
+        "bbox": null
+      },
+      "description": {
+        "value": "Container CMCU5578722, seal R10903846, 14 PCS, 4,961.39 Kg, 568.50 ft³, Cargo details: 4,961.39 Kg; FILTROS PARA AGUA PARTES Y ACCESORIOS; \"10,938.00 Lb\"; \"16.10 m3\"; PARTES PARA VEHÍCULO; WATER FILTERS PARTS AND ACCESSORIES.",
+        "confidence": 0.78,
+        "page": null,
+        "bbox": null
+      },
+      "value": {
+        "value": "",
+        "raw_value": "",
+        "parsed_value": null,
+        "confidence": 0,
+        "page": null,
+        "bbox": null
+      },
+      "hts_code": {
+        "value": "",
+        "raw_value": "",
+        "confidence": 0,
+        "page": null,
+        "bbox": null
+      },
+      "row_confidence": 0.78
+    }
+  ],
+  "cargo_rows": [],
+  "warnings": [
+    "shipper_name has low confidence and should be reviewed.",
+    "consignee_address has low confidence and should be reviewed."
+  ],
+  "extraction_metadata": {
+    "original_file_name": "document2.pdf",
+    "pages": 1,
+    "textract_features": [
+      "QUERIES",
+      "TABLES",
+      "FORMS",
+      "LAYOUT"
+    ],
+    "raw_table_count": 2,
+    "line_item_count": 1,
+    "cargo_row_count": 0
+  },
+  "raw_tables": []
+}

@@ -1,7 +1,7 @@
 {
   "type": "module",
   "scripts": {
-    "dev": "nodemon index.js"
+    "dev": "nodemon --legacy-watch index.js"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1045.0",
