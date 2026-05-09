@@ -1,6 +1,7 @@
 # Reform Document Extraction Portal
 
 I built the first version during the assessment window, and kept it as the first commit so it’s easy to see what was submitted initially. Later that evening, I spent more time on it because I was curious how I could make it feel closer to a real product. The latest version adds PDF viewing, confidence review, editable fields, line item review, and reviewed JSON export. 
+
 ## Features
 
 - Upload and preview PDFs
@@ -14,29 +15,34 @@ I built the first version during the assessment window, and kept it as the first
 ## Running the Project
 
 ### Backend
-
+```
 cd server
 npm install
+```
 Create server/.env:
 
 AWS_REGION=your-region
+
 AWS_ACCESS_KEY_ID=your-access-key
+
 AWS_SECRET_ACCESS_KEY=your-secret-key
+
 S3_BUCKET=your-s3-bucket
+
 PORT=4000
 
 Start the backend:
-
+```
 npm run dev
-
+```
 ### Frontend
 
 In another terminal:
-
+```
 cd client
 npm install
 npm run dev
-
+```
 The frontend expects the backend to run at:
 
 http://localhost:4000
@@ -47,12 +53,12 @@ The backend uploads the PDF to S3 and runs AWS Textract. Textract gives OCR text
 
 The backend normalizes that into the required schema:
 
-bill of lading number
-invoice number
-shipper name/address
-consignee name/address
-line items
-total value of goods
+- bill of lading number
+- invoice number
+- shipper name/address
+- consignee name/address
+- line items
+- total value of goods
 
 The frontend is a review workspace. I made this choice because document extraction is not always perfect. Instead of pretending the first extraction is final, the app lets the user review, correct, and export the final JSON.
 
@@ -103,17 +109,18 @@ The original version is preserved in the commit history.
 
 
 To see the commits:
-
+```
 git log --oneline --reverse
-
+```
 The first commit is the original submitted version. To view it locally:
-
+```
 git checkout <original-commit-hash>
-
+```
 To return to the latest version:
-
+```
 git checkout main
-
+```
 To compare the original version with the current version:
-
+```
 git diff <original-commit-hash>..main
+```
